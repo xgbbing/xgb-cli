@@ -1,0 +1,29 @@
+{
+  "name": "xgb-cli",
+  "version": "1.0.0",
+  "description": "前端脚手架CLI",
+  "bin": {
+    "xgb-cli": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node bin/index.js"
+  },
+  "keywords": [
+    "cli",
+    "github",
+    "template",
+    "init"
+  ],
+  "author": "xgb.xu@qq.com",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.5",
+    "ora": "^5.4.1",
+    "chalk": "^4.1.2",
+    "download-git-repo": "^2.0.0",
+    "figlet": "^1.7.0",
+    "fs-extra": "^11.0.0"
+  },
+  "devDependencies": {}
+}
