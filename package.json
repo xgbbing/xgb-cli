@@ -1,6 +1,6 @@
 {
   "name": "xgb-cli",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "前端脚手架CLI",
   "bin": {
     "xgb-cli": "./bin/index.js"
@@ -24,5 +24,10 @@
     "fs-extra": "^11.0.0",
     "inquirer": "^8.2.5",
     "ora": "^5.4.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xgbbing/xgb-cli.git"
+  },
+  "homepage": "https://github.com/xgbbing/xgb-cli"
 }
