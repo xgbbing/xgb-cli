@@ -4,7 +4,7 @@ A CLI tool to download and initialize projects from GitHub templates.
 
 ## templates
 
-- [react-components-menorepo-template](https://github.com/xgbbing/react-components-menorepo-template)
+- [react-components-menorepo-template](https://github.com/xgbbing/react-components-monorepo-template)
 基于 dumi + @ice/pkg 的 React Menorepo 组件库项目模板
 - [react-components-repo-template](https://github.com/xgbbing/react-components-repo-template)
 基于 dumi 的 React 组件库项目模板
