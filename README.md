@@ -2,6 +2,15 @@
 
 A CLI tool to download and initialize projects from GitHub templates.
 
+## templates
+
+- [react-components-menorepo-template](https://github.com/xgbbing/react-components-menorepo-template)
+基于 dumi + @ice/pkg 的 React Menorepo 组件库项目模板
+- [react-components-repo-template](https://github.com/xgbbing/react-components-repo-template)
+基于 dumi 的 React 组件库项目模板
+- [vue3-admin-repo-template](https://github.com/xgbbing/vue3-admin-repo-template)
+基于 Vue3 + TypeScript + Vite + Pinia + Element-Plus 的 后台管理系统项目模板
+
 ## Installation
 
 ```bash
@@ -23,22 +32,17 @@ xgb-cli init
 ```
 
 This will prompt you for:
-
-- GitHub template (owner/repo format)
+- Project name
+- GitHub template
 
 ### Use with options
 
 ```bash
-# Specify template
-xgb-cli init -t owner/repo
-
 # Examples
-xgb-cli init -t xgb/react-components-menorepo-template
+xgb-cli init my-app
+xgb-cli init -t react-components-menorepo-template
+xgb-cli init my-app -t react-components-menorepo-template
 ```
-
-## Options
-
-- `-t, --template <template>`: GitHub template in format `owner/repo` (default: `xgb/react-components-menorepo-template`)
 
 ## Features
 
@@ -46,22 +50,6 @@ xgb-cli init -t xgb/react-components-menorepo-template
 - 📥 Download templates from GitHub
 - 💬 Interactive prompts
 - ✨ Clean and simple interface
-
-## Development
-
-Clone the repository and install dependencies:
-
-```bash
-git clone <your-repo-url>
-cd xgb-cli
-npm install
-```
-
-Link locally for testing:
-
-```bash
-npm link
-```
 
 ## License
 
